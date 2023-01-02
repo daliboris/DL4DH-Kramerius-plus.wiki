@@ -107,8 +107,40 @@ Ukázka URL: `https://plus.nkp.cz/jobs/enriching`
 
 Seznam úloh, které se aplikovaly na dokumenty, je vidět rovněž na samostatné stránce (z nabídky `Obohacení` > `Úlohy obohacení`). Zobrazené položky lze filtrovat podle identifikátoru dokumentu, typu úlohy nebo jejího stavu. Kliknutím na tlačítko `Detail` se zobrazí podrobné informace o zvolené úloze (viz výše).
 
-# Obohacené publikace
+# Publikace
 
-# Publikování
+Ukázka URL: `https://plus.nkp.cz/publications`
 
-# Export
+Na samostatné stránce (nabídka `Publikace`) je k dispozici seznam všech dokumentů v systému Kramerius+, které prošly procesem obohacení. Seznam zobrazených položek lze filtrovat pomocí následujících parametrů:
+
+- název publikace
+- model (podle Krameria), tj. monografie, část monografie, periodikum, ročník periodika, číslo periodika, interní část a příloha
+- čas, před nímž byla úloha obohacení vytvořena
+- čas, po němž byla úloha obohacení vytvořena
+- zda je, nebo není publikace publikovaná pro badatele, tj. dostupná v aplikaci `DL4DH Feeder`
+- čas, po němž byla publikace publikována pro badatele
+- čas, před nímž byla publikace publikována pro badatele
+
+## Export
+
+Obohacené dokumenty je možné exportovat do jednoho se zvolených formátů. Nejprve je třeba pomocí zaškrtávacího pole v prvním sloupci tabulky označit položky určené k exportování. Kliknutím na tlačítko `Exportovat vybrané` se označené dokumenty exportují, přičemž se v zobrazeném dialogovém vybírá jednak formát exportu, jednak je podrobnější parametry, tj. které z dostupných údajů se mají do exportovaných dat zahrnout.
+
+### TEXT
+
+Exportuje pro každou stranu prostý text rozpoznaného textu.
+
+### ALTO
+
+Exportuje pro každou stranu rozpoznaný text ve formátu ALTO.
+
+### CSV
+
+Exportuje pro každou stranu text v tabulkovém formátu CSV, popř. TSV (jako oddělovač se volí čárka, nebo tabulátor).
+
+### JSON
+
+### TEI
+
+## Publikování
+
+Obohacené dokumenty je možné publikovat pro badatele v aplikaci `DL4DH Feeder`.
