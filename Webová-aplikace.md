@@ -21,6 +21,8 @@ Přihlášený uživatel má k dispozici následující položky ovládací nab�
 
 # Obohacení
 
+Ukázka URL: `https://plus.nkp.cz/enrichment/new`
+
 Během obohacovacího procesu se data a metadata dokumentů, které jsou dostupné v propojené instanci Krameria, rozšíří o další údaje, zejména o lemmatizaci a morfologickou analýzu textu, identifikaci pojmenovaných entit a údaje z balíčků NDK (pokud jsou k dispozici) a převede dokument do formátu TEI.
 
 Ke spouštění nového procesu obohacení vyberte z nabídky `Obohacení` > `Nové obohacení`.
@@ -70,6 +72,40 @@ V části `Název` můžete pojmenovat vytvářenou dávku obohacení (zejména 
 ## Spuštění obohacení
 
 Kliknutím na tlačítko `Vytvořit` vytvoříte proces určený pro obohacení dokumentů a spustíte jeho provádění.
+
+# Žádosti obohacení
+
+Ukázka URL: `https://plus.nkp.cz/enrichment`
+
+Výběrem z nabídky `Obohacení` > `Žádosti obohacení` se zobrazí seznam procesů obohacení, které uživatelé s právy kurátora digitální sbírky v systému Kramerius+ zadali. Seznamy probíhajících procesů se zobrazují chronologicky od posledního zadaného. Pomocí filtrování lze vyhledat konkrétní proces podle jeho `názvu` nebo `uživatele`, který požadavek zadal (případně kombinací obou podmínek).
+
+## Detail žádosti o obohacení
+
+Ukázka URL: `https://plus.nkp.cz/enrichment/1d6c7ac5-7c29-4d04-b784-36c77746d571`
+
+Po kliknutí na tlačítko `Detail` se zobrazí stránka s podrobnými informacemi o žádosti o obohacení, která obsahuje mj. seznam dokumentů, které jsou identifikované jejich UUID.
+
+Po kliknutí na identifikátor se zobrazí podrobnosti o úlohách (tj. Inicializace dat, Obohacení NDK, Obohacení externími nástroji, Obohacení TEI), které daný dokument absolvoval nebo bude absolvovat. Ke každé úloze lze zobrazit detailní informace kliknutím na tlačítko `Detail`.
+
+### Detail úlohy
+
+Ukázka URL: `https://plus.nkp.cz/jobs/enriching/a319b943-4171-4c63-b167-117370366d5b`
+
+Jednotlivé úlohy jsou rozděleny na dílčí kroky, u nichž je uveden nejen čas spuštění a dokončení, ale také jeho výsledný stav. Ten může nabývat jedné z následujících hodnot:
+
+- `CREATED` – krok byl vytvořen a čeká se na jeho spuštění
+- `STARTED` – krok byl spuštěn, aktuálně probíhá a čeká se na jeho dokončení
+- `COMPLETED` – krok byl dokončen bez chyb
+- `FAILED` – krok skončil chybou
+- `STOPPED` – provádění kroku bylo zastaveno
+
+Ze stránky s detaily o úloze je možné proces zastavit nebo restartovat (viz odpovídající tlačítka). Kurátor si může zobrazit daný dokument v prostředí Krameria. Kliknutím na tlačítko `Znovu načíst` se aktualizují informace o zobrazené úloze.
+
+## Úlohy obohacení
+
+Ukázka URL: `https://plus.nkp.cz/jobs/enriching`
+
+Seznam úloh, které se aplikovaly na dokumenty, je vidět rovněž na samostatné stránce (z nabídky `Obohacení` > `Úlohy obohacení`). Zobrazené položky lze filtrovat podle identifikátoru dokumentu, typu úlohy nebo jejího stavu. Kliknutím na tlačítko `Detail` se zobrazí podrobné informace o zvolené úloze (viz výše).
 
 # Obohacené publikace
 
