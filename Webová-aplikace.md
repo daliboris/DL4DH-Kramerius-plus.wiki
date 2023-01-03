@@ -4,6 +4,8 @@ Webová aplikace v testovacím provozu je k dispozici na adrese http://plus.nkp.
 
 Uživatel s přidělenými právy kurátora se přihlásí kliknutím na tlačítko `Přihlásit se pomocí Keycloaku`.
 
+![User-Prihlaseni](https://user-images.githubusercontent.com/8056045/210374092-829ad875-5a8e-47d6-b0b6-08070195dfc8.png)
+
 Po zadání přihlašovacího jména a hesla se vrátí zpět na výchozí stránku webové aplikace.
 
 Přihlášený uživatel má k dispozici následující položky ovládací nabídky:
@@ -19,6 +21,13 @@ Přihlášený uživatel má k dispozici následující položky ovládací nab�
   - Úlohy exportování
 - [Akce přihlášeného uživatele]
 
+# Odhlášení
+
+Uživatel se může ohlásit pomocí položky v nabídce s přihlašovacím jménem. Kliknutím na položku `Odhlásit` se odhlásí ze systému a nebude moci provádět žádné další úkony kromě přihlášení.
+
+![User-Odhlaseni](https://user-images.githubusercontent.com/8056045/210370568-4a198de8-2cee-40cd-a6dc-30548a52c23b.png)
+
+
 # Obohacení
 
 Ukázka URL: `https://plus.nkp.cz/enrichment/new`
@@ -27,9 +36,13 @@ Během obohacovacího procesu se data a metadata dokumentů, které jsou dostupn
 
 Ke spouštění nového procesu obohacení vyberte z nabídky `Obohacení` > `Nové obohacení`.
 
+![Enrichment-New-Konfigurace-Inicializace-dat](https://user-images.githubusercontent.com/8056045/210370701-21b789f8-15dd-403d-81cf-8ef12542d8ce.png)
+
 ## Publikace
 
 V části `Publikace` zadejte identifikátory obohacovaných dokumentů (např. `uuid:601834f0-62fd-11dd-ad5c-000d606f5dc6` pro knihu CAMPE, Joachim, Antonín MOJŽÍŠ a Daniel DEFOE. _Robinson._ V Praze: Nákladem Aloisa Hynka, knihkupce, 1884. Dostupné také z: https://www.digitalniknihovna.cz/nkp/uuid/uuid:601834f0-62fd-11dd-ad5c-000d606f5dc6). Identifikátory můžete přidávat zapsáním PID nebo odebírat pomocí ikony koše.
+
+![Enrichment-New-Publikace-UUID-Babicka](https://user-images.githubusercontent.com/8056045/210370775-27e0b41f-eca8-44c9-985f-0bb0efcc8dcb.png)
 
 ## Konfigurace
 V části `Konfigurace` můžete ovlivnit, jaké procesy a s jakými parametry ve fázi obohacování proběhnou:
@@ -43,9 +56,14 @@ V části `Konfigurace` můžete ovlivnit, jaké procesy a s jakými parametry v
 
 Při inicializaci dat dochází k ověření, že dokument existuje v propojené instanci Krameria, a k nahrání nezbytných metadat do systému Kramerius+. Pokud již dokument v systému Kramerius+ existuje a chcete přepsat jeho metadata novějšími (aktualizovanými v systému Kramerius), použijte volbu `Přepsat existující`.
 
+![Enrichment-New-Konfigurace-Inicializace-dat](https://user-images.githubusercontent.com/8056045/210370957-7faae3aa-1610-4540-8c9e-c005fabdf4d3.png)
+
+
 ### Obohacení NDK
 
 Při obohacení NDK dochází k tomu, že se součástí metadat k publikaci a k jednotlivým stranám stávají vybraná metadata z balíčků NDK. Tento proces proběhne pouze tehdy, pokud je balíček NDK dané publikace umístěn na souborovém úložišti serveru.
+
+![Enrichment-New-Konfigurace-Obohaceni-NDK](https://user-images.githubusercontent.com/8056045/210370998-dc4bb7ba-c934-4ac5-ade8-f53381cfa31c.png)
 
 ### Obohacení externími nástroji
 
@@ -59,25 +77,41 @@ Uvedené nástroje vycházejí z textu dokumentu, který je součástí formátu
 
 Pokud v systému Kramerius+ dokument obohacený externími nástroji již existuje a chcete jej nahradit novější verzí (např. díky lepšímu OCR v systému Kramerius nebo novější verzemi nástrojů UDPipe a NameTag), použijte volbu `Přepsat existující`.
 
+![Enrichment-New-Konfigurace-Obohaceni-externimi-nastroji](https://user-images.githubusercontent.com/8056045/210371094-3f206b1e-7445-4325-9e42-b5f687845132.png)
+
+
 ### Obohacení TEI
 
 Během tohoto procesu se na základě výstupů v předchozích fázích vytváří kompletní dokument ve formátu [TEI](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html).
 
 Pokud v systému Kramerius+ dokument ve formátu TEI již existuje a chcete jej nahradit novější verzí použijte volbu `Přepsat existující`.
 
+
+![Enrichment-New-Konfigurace-Obohaceni-TEI](https://user-images.githubusercontent.com/8056045/210371140-72d6da57-62e8-44f4-9a8a-51480f557a94.png)
+
 ### Název
 
 V části `Název` můžete pojmenovat vytvářenou dávku obohacení (zejména pro více dokumentů) pro její snazší identifikaci při kontrole zpracování.
 
+![Enrichment-New-Konfigurace-Nazev-Babicka](https://user-images.githubusercontent.com/8056045/210371184-f0dd684f-1bcc-46f7-b1cb-7ec25b18b5e9.png)
+
+
 ## Spuštění obohacení
 
 Kliknutím na tlačítko `Vytvořit` vytvoříte proces určený pro obohacení dokumentů a spustíte jeho provádění.
+
+![Enrichment-New-Uspesna-operace](https://user-images.githubusercontent.com/8056045/210371236-fe938386-7bac-4bd1-b139-db995fbef5d6.png)
+
 
 # Žádosti obohacení
 
 Ukázka URL: `https://plus.nkp.cz/enrichment`
 
 Výběrem z nabídky `Obohacení` > `Žádosti obohacení` se zobrazí seznam procesů obohacení, které uživatelé s právy kurátora digitální sbírky v systému Kramerius+ zadali. Seznamy probíhajících procesů se zobrazují chronologicky od posledního zadaného. Pomocí filtrování lze vyhledat konkrétní proces podle jeho `názvu` nebo `uživatele`, který požadavek zadal (případně kombinací obou podmínek).
+
+
+![Enrichment-Seznam](https://user-images.githubusercontent.com/8056045/210371299-fba59157-9327-4c8b-ba43-53e7c0c43bd7.png)
+
 
 ## Detail žádosti o obohacení
 
@@ -86,6 +120,10 @@ Ukázka URL: `https://plus.nkp.cz/enrichment/1d6c7ac5-7c29-4d04-b784-36c77746d57
 Po kliknutí na tlačítko `Detail` se zobrazí stránka s podrobnými informacemi o žádosti o obohacení, která obsahuje mj. seznam dokumentů, které jsou identifikované jejich UUID.
 
 Po kliknutí na identifikátor se zobrazí podrobnosti o úlohách (tj. Inicializace dat, Obohacení NDK, Obohacení externími nástroji, Obohacení TEI), které daný dokument absolvoval nebo bude absolvovat. Ke každé úloze lze zobrazit detailní informace kliknutím na tlačítko `Detail`.
+
+![Enrichment-Detail](https://user-images.githubusercontent.com/8056045/210371443-2abf35bb-72db-4cf6-b485-d6cda3c43e74.png)
+
+
 
 ### Detail úlohy
 
@@ -101,11 +139,16 @@ Jednotlivé úlohy jsou rozděleny na dílčí kroky, u nichž je uveden nejen �
 
 Ze stránky s detaily o úloze je možné proces zastavit nebo restartovat (viz odpovídající tlačítka). Kurátor si může zobrazit daný dokument v prostředí Krameria. Kliknutím na tlačítko `Znovu načíst` se aktualizují informace o zobrazené úloze.
 
+![Enrichment-Uloha-Detail](https://user-images.githubusercontent.com/8056045/210371487-cb44e498-b05e-462d-9567-5f3f60dddcbc.png)
+
 ## Úlohy obohacení
 
 Ukázka URL: `https://plus.nkp.cz/jobs/enriching`
 
 Seznam úloh, které se aplikovaly na dokumenty, je vidět rovněž na samostatné stránce (z nabídky `Obohacení` > `Úlohy obohacení`). Zobrazené položky lze filtrovat podle identifikátoru dokumentu, typu úlohy nebo jejího stavu. Kliknutím na tlačítko `Detail` se zobrazí podrobné informace o zvolené úloze (viz výše).
+
+![Jobs-Enriching](https://user-images.githubusercontent.com/8056045/210371783-7d2cb837-4aec-4b82-8763-95803846a9cd.png)
+
 
 # Publikace
 
