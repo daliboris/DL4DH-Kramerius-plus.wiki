@@ -36,11 +36,12 @@ Během obohacovacího procesu se data a metadata dokumentů, které jsou dostupn
 
 Ke spouštění nového procesu obohacení vyberte z nabídky `Obohacení` > `Nové obohacení`.
 
-![Enrichment-New-Konfigurace-Inicializace-dat](https://user-images.githubusercontent.com/8056045/210370701-21b789f8-15dd-403d-81cf-8ef12542d8ce.png)
+![Enrichment-New](https://user-images.githubusercontent.com/8056045/210376710-1e9a0cdf-1080-41b9-b7d9-1efd5677eaf6.png)
+
 
 ## Publikace
 
-V části `Publikace` zadejte identifikátory obohacovaných dokumentů (např. `uuid:601834f0-62fd-11dd-ad5c-000d606f5dc6` pro knihu CAMPE, Joachim, Antonín MOJŽÍŠ a Daniel DEFOE. _Robinson._ V Praze: Nákladem Aloisa Hynka, knihkupce, 1884. Dostupné také z: https://www.digitalniknihovna.cz/nkp/uuid/uuid:601834f0-62fd-11dd-ad5c-000d606f5dc6). Identifikátory můžete přidávat zapsáním PID nebo odebírat pomocí ikony koše.
+V části `Publikace` zadejte identifikátory obohacovaných dokumentů (např. `uuid:3a4ca630-161b-11e8-bdb0-005056827e51` pro knihu NĚMCOVÁ, Božena. _Babička: obrazy z venkovského života_. Praha: A. Hlavatá, 1914. Dostupné také z: https://www.digitalniknihovna.cz/nkp/uuid/uuid:3a4ca630-161b-11e8-bdb0-005056827e51). Identifikátory můžete přidávat zapsáním PID nebo odebírat pomocí ikony koše.
 
 ![Enrichment-New-Publikace-UUID-Babicka](https://user-images.githubusercontent.com/8056045/210370775-27e0b41f-eca8-44c9-985f-0bb0efcc8dcb.png)
 
@@ -123,8 +124,6 @@ Po kliknutí na identifikátor se zobrazí podrobnosti o úlohách (tj. Iniciali
 
 ![Enrichment-Detail](https://user-images.githubusercontent.com/8056045/210371443-2abf35bb-72db-4cf6-b485-d6cda3c43e74.png)
 
-
-
 ### Detail úlohy
 
 Ukázka URL: `https://plus.nkp.cz/jobs/enriching/a319b943-4171-4c63-b167-117370366d5b`
@@ -154,7 +153,11 @@ Seznam úloh, které se aplikovaly na dokumenty, je vidět rovněž na samostatn
 
 Ukázka URL: `https://plus.nkp.cz/publications`
 
-Na samostatné stránce (nabídka `Publikace`) je k dispozici seznam všech dokumentů v systému Kramerius+, které prošly procesem obohacení. Seznam zobrazených položek lze filtrovat pomocí následujících parametrů:
+Na samostatné stránce (nabídka `Publikace`) je k dispozici seznam všech dokumentů v systému Kramerius+, které prošly procesem obohacení.
+
+![Publications-Seznam](https://user-images.githubusercontent.com/8056045/210377427-d56c3380-e9f5-41ff-b31c-16d36b72f86b.png)
+
+Seznam zobrazených položek lze filtrovat pomocí následujících parametrů:
 
 - název publikace
 - model (podle Krameria), tj. monografie, část monografie, periodikum, ročník periodika, číslo periodika, interní část a příloha
@@ -163,6 +166,8 @@ Na samostatné stránce (nabídka `Publikace`) je k dispozici seznam všech doku
 - zda je, nebo není publikace publikovaná pro badatele, tj. dostupná v aplikaci `DL4DH Feeder`
 - čas, po němž byla publikace publikována pro badatele
 - čas, před nímž byla publikace publikována pro badatele
+
+![Publications-Seznam-Filtr](https://user-images.githubusercontent.com/8056045/210377461-dc4f209e-5a21-4e33-858f-4b6aba6f406c.png)
 
 ## Export
 
@@ -176,9 +181,13 @@ Vygenerované soubory jsou vždy ve formátu ZIP a ukládají se na vyhrazené �
 
 Exportuje pro každou stranu prostý text rozpoznaného textu.
 
+![Publications-Export-TEXT](https://user-images.githubusercontent.com/8056045/210378035-232dccfa-86f5-4fd6-863d-406fe10f453d.png)
+
 ### ALTO
 
 Exportuje pro každou stranu rozpoznaný text ve formátu ALTO.
+
+![Publications-Export-ALTO](https://user-images.githubusercontent.com/8056045/210378069-2e47c65f-da46-4d3e-bfdb-98d3b7bd1dee.png)
 
 ### CSV
 
@@ -196,6 +205,8 @@ Exportuje pro každou stranu text v tabulkovém formátu CSV, popř. TSV (jako o
 - Feats
 - NameTag - úroveň tokenu
 
+![Publications-Export-CSV](https://user-images.githubusercontent.com/8056045/210378153-05377522-ba03-40bb-9358-52dc2dd2a881.png)
+
 ### JSON
 
 Exportuje pro každou stranu text v tabulkovém formátu JSON. Do exportu lze zahrnout jeden z následujících údajů, které budou tvořit hodnoty výsledného záznamu:
@@ -211,6 +222,8 @@ Exportuje pro každou stranu text v tabulkovém formátu JSON. Do exportu lze za
 - XPosTag
 - Feats
 - NameTag - úroveň tokenu
+
+![Publications-Export-JSON](https://user-images.githubusercontent.com/8056045/210378223-8dd9b67c-08af-40d7-95a8-f2dda3d24dcb.png)
 
 ### TEI
 
@@ -244,13 +257,19 @@ Při exportu informací z obohacení pomocí NameTagu lze do výstupu v TEI zahr
 - p – jména osob
 - t – časové údaje
 
+![Publications-Export-TEI](https://user-images.githubusercontent.com/8056045/210378284-dd7758b1-f88e-4ae3-906b-0b018ed9b4e1.png)
+
 ## Publikování
 
 Ukázka URL: `https://plus.nkp.cz/publications/uuid:54fa2540-4157-11e8-84e3-005056827e52`
 
 Obohacené dokumenty je možné publikovat pro badatele, díky čemuž se stanou dostupné v aplikaci `DL4DH Feeder`. V seznamu publikací (nabídka `Publikace`) klikněte na tlačítko `Detail` ve sloupci `Akce`. Zobrazí se stránka s podrobnými informacemi o digitalizovaném a obohaceném dokumentu. Kliknutím na tlačítko `Publikovat` dokument zpřístupníte pro badatele. Od této chvíle bude v `DL4DH Feederu` dokument označen jako obohacený.
 
+![Publication-Publikovat](https://user-images.githubusercontent.com/8056045/210378598-106585a4-00c7-4a2c-9de5-7af29e57f1a3.png)
+
 Chcete-li obohacenou publikaci z `DL4DH Feederu` stáhnout, aby nebyly dostupné pokročilé funkce pro její vyhledávání nebo export, na stránce s detaily o dokumentu klikněte na tlačítko `Zrušit publikování`.
+
+![Publication-Zrusit-publikovani](https://user-images.githubusercontent.com/8056045/210378759-e7165d59-d90c-4ee0-b31a-83f895f731d5.png)
 
 # Export
 
@@ -262,11 +281,16 @@ V seznamu na stránce s žádostmi o export je vidět datum vytvoření žádost
 
 Kliknutím na tlačítko `Detail` v posledním sloupci tabulky se dostanete na stránku s podrobnými informacemi.
 
+
+![Exports](https://user-images.githubusercontent.com/8056045/210378927-f7b774fe-3629-4ff2-a522-c92355ff9f2a.png)
+
 ### Detail žádosti o export
 
 Ukázka URL: `https://plus.nkp.cz/exports/5c28146b-fe68-404a-9c6b-c2f8d8ab758a`
 
 Na stránce s detailními údaji jsou vidět podrobnosti o vytvořeném exportu včetně seznamu jednotlivých dokumentů, které se exportovaly. Na počítač uživatele je možné stáhnout exportované soubory jednotlivých dokumentů (tlačítko `Stáhnout`) i všech dokumentů zahrnutých do exportu najednou (tlačítko `Stáhnout hromadný export`).
+
+![Exports-Detail](https://user-images.githubusercontent.com/8056045/210379015-9a3d57b5-7fe3-4780-9398-3f06aa1b92ff.png)
 
 ## Úlohy exportování
 
@@ -274,8 +298,12 @@ Ukázka URL: `https://plus.nkp.cz/jobs/exporting`
 
 Na stránce s úlohami exportování je dostupný seznam exportů jednotlivých dokumentů. Zobrazené položky lze filtrovat podle identifikátoru (UUID), typu úlohy (export do formátu ALTO, CSV, JSON, TEI, TEXT) a stavu, jakým úloha skončila (CREATED, COMPLETED, STARTED, STOPPED, FAILED).
 
+![Jobs-Exporting](https://user-images.githubusercontent.com/8056045/210379164-78b244d3-684a-43d0-bf90-a5f14d8aee26.png)
+
 ### Detail úlohy exportování
 
 Ukázka URL: `https://plus.nkp.cz/jobs/exporting/0f1438da-3ea8-47b0-9e49-662c020966d6` 
 
 Kliknutím na tlačítko `Detail` se přesunete na stránku s podrobnými informacemi o exportu, kde je možné zjistit podrobné informace o prováděné úloze, jednotlivých krocích i příčinách problémů.
+
+![Jobs-Exporting-Detail](https://user-images.githubusercontent.com/8056045/210379326-d00fa49f-b2ef-40ac-b8e4-4565da8f8711.png)
