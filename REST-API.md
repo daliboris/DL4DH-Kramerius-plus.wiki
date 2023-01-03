@@ -19,9 +19,19 @@ Pro komunikaci s koncovými body pomocí pravidel REST lze využít volně dostu
 - [RestSharp](https://restsharp.dev)
 - [Wget](https://www.gnu.org/software/wget/)
 
+# Ukázky
+
+Ukázky práce s REST API aplikace Kramerius+ je ve [veřejném repozitáři](https://www.postman.com/dl4dh-tests/workspace/dl4dh-kramerius) programu Postman.
+
 # Přehled koncových bodů
 
 Koncové body jsou seskupeny podle toho, s jakými objekty pracují. 
+
+## Práce s obohacením
+
+- `/api/enrichment`
+- `/api/enrichment/{id}`
+- `/api/enrichment/list`
 
 ## Práce s úlohami
 
@@ -30,6 +40,17 @@ Koncové body jsou seskupeny podle toho, s jakými objekty pracují.
 - `/api/jobs/{id}`
 - `/api/jobs/list/exporting`
 - `/api/jobs/list/enriching`
+
+## Práce s dokumenty (publikacemi)
+
+- `/api/publications/{id}`
+- `/api/publications/{id}/pages`
+- `/api/publications/{id}/pages/{pageId}`
+- `/api/publications/{id}/children`
+- `/api/publications/{id}/unpublish`
+- `/api/publications/{id}/publish`
+- `/api/publications/list`
+- `/api/publications/list/published`
 
 ## Práce s exporty
 
@@ -45,27 +66,8 @@ Koncové body jsou seskupeny podle toho, s jakými objekty pracují.
 
 - `/api/files/{id}`
 
-## Práce s obohacením
-
-- `/api/enrichment`
-- `/api/enrichment/{id}`
-- `/api/enrichment/list`
-
 ## Informace
 
 - `/api/info`
 - `/api/users/me`
-
-## Práce s dokumenty (publikacemi)
-
-- `/api/publications/{id}`
-- `/api/publications/{id}/pages`
-- `/api/publications/{id}/pages/{pageId}`
-- `/api/publications/{id}/children`
-- `/api/publications/{id}/unpublish`
-- `/api/publications/{id}/publish`
-- `/api/publications/list`
-- `/api/publications/list/published`
-
-
 
