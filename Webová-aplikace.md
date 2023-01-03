@@ -125,6 +125,10 @@ Na samostatné stránce (nabídka `Publikace`) je k dispozici seznam všech doku
 
 Obohacené dokumenty je možné exportovat do jednoho se zvolených formátů. Nejprve je třeba pomocí zaškrtávacího pole v prvním sloupci tabulky označit položky určené k exportování. Kliknutím na tlačítko `Exportovat vybrané` se označené dokumenty exportují, přičemž se v zobrazeném dialogovém vybírá jednak formát exportu, jednak je podrobnější parametry, tj. které z dostupných údajů se mají do exportovaných dat zahrnout.
 
+_Export (jedné i více publikací) je možné vhodně pojmenovat a následně se k němu vracet._
+
+Vygenerované soubory jsou vždy ve formátu ZIP a ukládají se na vyhrazené úložiště na serveru. Dokument ve formátu TEI obsahuje kompletní text jednoho dokumentu včetně doprovodných metadat. V případě dalších formátů se pro každou stranu generuje samostatný soubor, zároveň se generuje zastřešovací soubor s informacemi o souborech jednotlivých stran. Pokud má dokument hierarchickou strukturu (např. periodika jsou tvořena ročníky a následně jednotlivými čísly), ukládají se dokumenty jednotlivých stran do hierarchicky uspořádaných složek.
+
 ### TEXT
 
 Exportuje pro každou stranu prostý text rozpoznaného textu.
@@ -135,12 +139,100 @@ Exportuje pro každou stranu rozpoznaný text ve formátu ALTO.
 
 ### CSV
 
-Exportuje pro každou stranu text v tabulkovém formátu CSV, popř. TSV (jako oddělovač se volí čárka, nebo tabulátor).
+Exportuje pro každou stranu text v tabulkovém formátu CSV, popř. TSV (jako oddělovač se volí čárka, nebo tabulátor). Do exportu lze zahrnout jeden z následujících údajů, které budou tvořit sloupce výsledné tabulky:
+
+- Nadpis
+- Číslo strany
+- NameTag - úroveň stránky
+- Číslo tokenu na stránce
+- Obsah tokenu
+- Číslo tokenu ve větě
+- Lemma
+- UPosTag
+- XPosTag
+- Feats
+- NameTag - úroveň tokenu
 
 ### JSON
 
+Exportuje pro každou stranu text v tabulkovém formátu JSON. Do exportu lze zahrnout jeden z následujících údajů, které budou tvořit hodnoty výsledného záznamu:
+
+- Nadpis
+- Číslo strany
+- NameTag - úroveň stránky
+- Číslo tokenu na stránce
+- Obsah tokenu
+- Číslo tokenu ve větě
+- Lemma
+- UPosTag
+- XPosTag
+- Feats
+- NameTag - úroveň tokenu
+
 ### TEI
+
+Exportuje text publikace včetně metadat o ní v podobě jednoho dokumentu XML ve formátu [TEI](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html).
+
+Při exportu informací z dokumentu ALTO lze do výstupu v TEI zahrnout následující parametry:
+
+- height – výšku rámečku s textem
+- width – výšku rámečku s textem
+- vpos – vertikální umístění rámečku s textem na stránce
+- hpos – horizontální umístění rámečku s textem na stránce
+- jiný znak
+
+Při exportu informací z obohacení pomocí UDPipe lze do výstupu v TEI zahrnout následující parametry:
+
+- n – pořadí tokenu ve větě
+- lemma – reprezentativní podoba slovního tvaru
+- pos – slovní druh
+- msd – morfologické kategorie slovního tvaru
+- join – informace o mezeře před interpunkcí
+- jiný znak – informace o samostatném znaku (nikoli slovu)
+
+Při exportu informací z obohacení pomocí NameTagu lze do výstupu v TEI zahrnout následující entity (podrobnější vysvětlení viz [zde](https://github.com/LIBCAS/DL4DH-TEI-Converter/issues/2#issuecomment-1342751615)):
+
+- a – čísla (součásti adres)
+- g – geografické názvy
+- i – názvy institucí
+- m – názvy médií
+- n – čísla se specifickým významem
+- o – názvy věcí
+- p – jména osob
+- t – časové údaje
 
 ## Publikování
 
-Obohacené dokumenty je možné publikovat pro badatele v aplikaci `DL4DH Feeder`.
+Ukázka URL: `https://plus.nkp.cz/publications/uuid:54fa2540-4157-11e8-84e3-005056827e52`
+
+Obohacené dokumenty je možné publikovat pro badatele, díky čemuž se stanou dostupné v aplikaci `DL4DH Feeder`. V seznamu publikací (nabídka `Publikace`) klikněte na tlačítko `Detail` ve sloupci `Akce`. Zobrazí se stránka s podrobnými informacemi o digitalizovaném a obohaceném dokumentu. Kliknutím na tlačítko `Publikovat` dokument zpřístupníte pro badatele. Od této chvíle bude v `DL4DH Feederu` dokument označen jako obohacený.
+
+Chcete-li obohacenou publikaci z `DL4DH Feederu` stáhnout, aby nebyly dostupné pokročilé funkce pro její vyhledávání nebo export, na stránce s detaily o dokumentu klikněte na tlačítko `Zrušit publikování`.
+
+# Export
+
+## Žádosti exportu
+
+Ukázka URL: `https://plus.nkp.cz/exports`
+
+V seznamu na stránce s žádostmi o export je vidět datum vytvoření žádosti, který uživatel žádost vytvořil, do jakého formátu se data exportovala a za byl export ukončen.
+
+Kliknutím na tlačítko `Detail` v posledním sloupci tabulky se dostanete na stránku s podrobnými informacemi.
+
+### Detail žádosti o export
+
+Ukázka URL: `https://plus.nkp.cz/exports/5c28146b-fe68-404a-9c6b-c2f8d8ab758a`
+
+Na stránce s detailními údaji jsou vidět podrobnosti o vytvořeném exportu včetně seznamu jednotlivých dokumentů, které se exportovaly. Na počítač uživatele je možné stáhnout exportované soubory jednotlivých dokumentů (tlačítko `Stáhnout`) i všech dokumentů zahrnutých do exportu najednou (tlačítko `Stáhnout hromadný export`).
+
+## Úlohy exportování
+
+Ukázka URL: `https://plus.nkp.cz/jobs/exporting`
+
+Na stránce s úlohami exportování je dostupný seznam exportů jednotlivých dokumentů. Zobrazené položky lze filtrovat podle identifikátoru (UUID), typu úlohy (export do formátu ALTO, CSV, JSON, TEI, TEXT) a stavu, jakým úloha skončila (CREATED, COMPLETED, STARTED, STOPPED, FAILED).
+
+### Detail úlohy exportování
+
+Ukázka URL: `https://plus.nkp.cz/jobs/exporting/0f1438da-3ea8-47b0-9e49-662c020966d6` 
+
+Kliknutím na tlačítko `Detail` se přesunete na stránku s podrobnými informacemi o exportu, kde je možné zjistit podrobné informace o prováděné úloze, jednotlivých krocích i příčinách problémů.
