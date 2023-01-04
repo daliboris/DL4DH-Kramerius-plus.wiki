@@ -77,13 +77,13 @@ Aby byl nastavené proměnné prostředí funkční, musíte zvolené prostřed�
 
 ## Volání koncových bodů
 
-Na záložce `Collections` si vyberte (naklonovaou) složku a v jejím rámci volání požadované funkce. Volání `Získat informaci o napojeném Krameriu a verzi aplikace` z kolekce `Informace / Info` vrací v odpovědi informace o aktuální verzi systému `Kramerius+` a o propojené instanci systému `Kramerius`. (Tento požadavek nevyžaduje autentizaci, takže je nezbytné nastavit pouze hodnotu proměnné `baseUrl`).
+Na záložce `Collections` si vyberte (naklonovaou) složku a v jejím rámci volání požadované funkce. Volání `Informace o verzi Krameria+ a napojeném Krameriu` z kolekce `Informace / Info` vrací v odpovědi informace o aktuální verzi systému `Kramerius+` a o propojené instanci systému `Kramerius`. (Tento požadavek nevyžaduje autentizaci, takže je nezbytné nastavit pouze hodnotu proměnné `baseUrl`).
 
-![Postman-Collection-Ziskat-informaci-Response](https://user-images.githubusercontent.com/8056045/210474742-ec6899ec-bd39-4d26-928b-c0a762f90fe3.png)
+![Postman-Collection-Informace-o-Krameriovi-Response](https://user-images.githubusercontent.com/8056045/210476225-36924ca9-4e18-4099-a1a5-9915d343610d.png)
 
 Záložka s testy může ukázat na příčinu problémů, pokud k nějakým dojde.
 
-![Postman-Collection-Ziskat-informaci-Tests](https://user-images.githubusercontent.com/8056045/210474748-e03c0f4e-f53d-4a2b-a469-07fb9a9cf12e.png)
+![Postman-Collection-Informace-o-Krameriovi-Tests](https://user-images.githubusercontent.com/8056045/210476244-64211173-dc31-424c-ab02-7c54538df5c7.png)
 
 # Přehled koncových bodů
 
